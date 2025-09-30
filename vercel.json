@@ -1,0 +1,9 @@
+{
+  "regions": ["lhr1", "iad1"],
+  "buildCommand": null,
+  "outputDirectory": null,
+  "env": {
+    "AMADEUS_API_KEY": "wCw6jwRfPGr8p1dMqeYaGxGJPgHhsHxY",
+    "AMADEUS_API_SECRET": "MGxmxkc4fIXF0Hmq"
+  }
+}

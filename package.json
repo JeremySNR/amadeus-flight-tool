@@ -1,0 +1,28 @@
+{
+  "name": "amadeus-flight-tool",
+  "version": "1.0.0",
+  "description": "Amadeus Flight Search API wrapper for Vapi integration",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "amadeus",
+    "flight",
+    "api",
+    "vapi",
+    "vercel",
+    "serverless"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vercel": "^32.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
